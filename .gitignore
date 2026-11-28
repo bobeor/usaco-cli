@@ -1,0 +1,13 @@
+# Build and test artifacts
+/usaco-cli-go
+/usaco-cli-go.exe
+*.test
+*.out
+build/
+
+# Local credentials
+creds.json
+
+# Zed editor
+.zed/
+
